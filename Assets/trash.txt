@@ -1,0 +1,252 @@
+using UnityEngine;
+
+public class bonesPhysics : MonoBehaviour
+{
+    //// Start is called once before the first execution of Update after the MonoBehaviour is created
+    //float rot = 0f;
+    //public Transform[] bones;
+    //public float stiffness = 0.0000006f;
+
+    //private Quaternion[] initialRotations;
+
+    //void Start()
+    //{
+    //    initialRotations = new Quaternion[bones.Length];
+    //    for (int i = 0; i < bones.Length; i++)
+    //    {
+    //        initialRotations[i] = bones[i].localRotation;
+    //    }
+    //}
+
+    //void Update()
+    //{
+    //    for (int i = 1; i < bones.Length; i++)
+    //    {
+    //        Quaternion targetRotation = bones[i - 1].localRotation;
+    //        bones[i].localRotation = Quaternion.Slerp(bones[i].localRotation, targetRotation, Time.deltaTime * stiffness);
+    //    }
+    //}
+}
+
+
+//try
+            //{
+            //    Flambar(
+            //        Pilar.Secao,
+            //        Menu.AlturaPilar,
+            //        Menu.Carga,
+            //        Vinculos.CoeficienteFlambagem,
+            //        Pilar.DIVISOES_MALHA + 1,
+            //        Menu.Exagero,
+            //        Menu.MaterialPropriedades);
+            //}
+            //catch
+            //{
+
+            //}
+            //var cargaCritica = CalcCargaCritica();
+
+            //Menu.AlterarCargaCriticaInfo(cargaCritica);
+
+            //Menu.sld_Carga.maxValue = (float)cargaCritica;
+
+            //ForcaVetorGO.GetComponent<Transform>().localPosition += new Vector3(0, Menu.AlturaPilar + 0.5f, 0);
+
+            //var go_Sapata = new GameObject("go_Sapata");
+            //var mf = go_Sapata.AddComponent<MeshFilter>();
+            //MeshRenderer mr2 = go_Sapata.AddComponent<MeshRenderer>();
+            //UnityEngine.Material material2 = Resources.Load<UnityEngine.Material>(
+            //    menu.MaterialPropriedades.NomeMaterialUnity);
+            //mr2.material = material2;
+            //var sapata = new EngasteModel();
+            //sapata.Altura = 0.2f;
+            //sapata.Base = 0.2f;
+            //sapata.Malha(ref mf);
+            //Menu.OnParamAMudou += Menu_OnParamAMudou;
+
+            public FlambagemMenu()
+    {
+        //txt_ParamA = GameObject.Find("txt_ParamA").GetComponent<TextMeshProUGUI>();
+        //txt_ParamB = GameObject.Find("txt_ParamB").GetComponent<TextMeshProUGUI>();
+        //txt_ParamC = GameObject.Find("txt_ParamC").GetComponent<TextMeshProUGUI>();
+        //txt_ParamD = GameObject.Find("txt_ParamD").GetComponent<TextMeshProUGUI>();
+        //txt_ParamE = GameObject.Find("txt_ParamE").GetComponent<TextMeshProUGUI>();
+
+        //txt_SecaoInfo = GameObject.Find("txt_SecaoInfo").GetComponent<TextMeshProUGUI>();
+        //txt_CargaInfo = GameObject.Find("txt_CargaInfo").GetComponent<TextMeshProUGUI>();
+        //txt_CargaCriticaInfo = GameObject.Find("txt_CargaCriticaInfo").GetComponent<TextMeshProUGUI>();
+        
+        //sld_ParamA = GameObject.Find("sld_ParamA").GetComponent<Slider>();
+        //sld_ParamB = GameObject.Find("sld_ParamB").GetComponent<Slider>();
+        //sld_ParamC = GameObject.Find("sld_ParamC").GetComponent<Slider>();
+        //sld_ParamD = GameObject.Find("sld_ParamD").GetComponent<Slider>();
+        //sld_ParamE = GameObject.Find("sld_ParamE").GetComponent<Slider>();
+
+        //sld_AlturaPilar = GameObject.Find("sld_AlturaPilar").GetComponent<Slider>();
+        //dd_SecaoPilar = GameObject.Find("dd_SecaoPilar").GetComponent<TMP_Dropdown>();
+        //sld_Exagero = GameObject.Find("sld_Exagero").GetComponent<Slider>();
+        //sld_Carga = GameObject.Find("sld_Carga").GetComponent<Slider>();
+
+        //AlterarTxts(SecaoVisualizadorParametros.Forma.);
+    }//void OnMaterialMudado(int index)
+        //{
+        //    var materialPropriedades = Utils.ListaMateriais[index];
+
+        //    UnityEngine.Material mat = Resources.Load<UnityEngine.Material>(
+        //        materialPropriedades.NomeMaterialUnity);
+
+        //    Menu.MaterialPropriedades = materialPropriedades;
+
+        //    var b = PilarGO.GetComponent<MeshRenderer>();
+        //    b.material = mat;
+
+        //    var cargaCritica = CalcCargaCritica();
+
+        //    Menu.AlterarCargaCriticaInfo(cargaCritica);
+
+        //    Menu.sld_Carga.maxValue = (float)cargaCritica;
+
+
+        //    Flambar(
+        //        Pilar.Secao,
+        //        Menu.AlturaPilar,
+        //        Menu.Carga,
+        //        Vinculos.CoeficienteFlambagem,
+        //        Pilar.DIVISOES_MALHA + 1,
+        //        Menu.Exagero,
+        //        Menu.MaterialPropriedades);
+
+        //void OnSecaoPilarMudado(int index)
+        //{
+        //    var filtro = Utils.ListaSecoes[secaoPilar].Menu;
+        //    Utils.SeletorMenuLateral(Menu.ListaObjetos, filtro);
+        //    var Pilar.FiltroMalha = PilarGO.GetComponent<MeshFilter>();
+
+        //    var secaoObjeto = Activator.CreateInstance(
+        //        Menu.SecaoVisualizadorParametros.Forma,
+        //        Menu.ParamA,
+        //        Menu.ParamB,
+        //        Menu.ParamC,
+        //        Menu.ParamD,
+        //        Menu.ParamE) as ISecao;
+
+        //    Pilar.Secao = secaoObjeto;
+
+        //    var cargaCritica = CalcCargaCritica();
+
+        //    Menu.AlterarCargaCriticaInfo(cargaCritica);
+
+        //    Menu.sld_Carga.maxValue = (float)cargaCritica;
+
+        //    Pilar.Secao.Extrude(
+        //        Menu.AlturaPilar,
+        //        ref Pilar.FiltroMalha,
+        //        DIVISOES_MALHA);
+
+        //    Refresh();
+        //}
+
+
+        //private void OnValidate()
+        //{
+        //    if (_vinculoTopo != null)
+        //        _vinculoTopo.TipoVinculo = _tiposVinculos[Superior.TipoVinculo];
+
+        //    if (_vinculoBase != null)
+        //        _vinculoBase.TipoVinculo = _tiposVinculos[Inferior.TipoVinculo];
+
+        //    Debug.Log(Superior.TipoVinculo);
+        //    if (_superior.TipoVinculo != Superior.TipoVinculo)
+        //    {
+        //        Superior = _superior;
+        //    }
+
+        //    if (_inferior.TipoVinculo != Inferior.TipoVinculo)
+        //    {
+        //        Inferior = _inferior;
+        //    }
+
+        //    BaseVinculo = _baseVinculo;
+        //    AlturaVinculo = _alturaVinculo;
+        //    AtualizarMalha();
+        //}
+
+
+        //_vinculoTopo.TipoVinculo = _tiposVinculos[Superior.TipoVinculo];
+            //_vinculoBase.TipoVinculo = _tiposVinculos[Inferior.TipoVinculo];
+
+            //_vinculoTopo = _vinculoTopoGO.GetComponent<Vinculo>();
+            //_vinculoBase = _vinculoBaseGO.GetComponent<Vinculo>();
+            //_filtroMalhaVinculoBase = _vinculoBaseGO.GetComponent<MeshFilter>();
+            //_filtroMalhaVinculoTopo = _vinculoTopoGO.GetComponent<MeshFilter>();
+            //_vinculoTopo.TipoVinculo.AtualizarMalha(ref _filtroMalhaVinculoTopo);
+            //_vinculoBase.TipoVinculo.AtualizarMalha(ref _filtroMalhaVinculoBase);
+
+
+                    [SerializeField]
+        private IVinculo _inferior;
+        public IVinculo Inferior { 
+            get => _inferior;
+            set => _inferior = value;
+        }
+
+        [SerializeField]
+        private IVinculo _superior;
+        public IVinculo Superior {
+            get => _superior;
+            set => _superior = value;
+        }
+
+        //ForcaVetorGO = GameObject.Find("go_VetorForca");
+            
+            //VinculoEventosTopo = VinculoTopoGO.GetComponent<VinculoEventos>();
+            //VinculoEventosBase = VinculoTopoGO.GetComponent<VinculoEventos>();
+
+            void OnAlturaPilarMudado(float value)
+        {
+            Menu.AlturaPilar = value;
+            ForcaVetorGO.GetComponent<Transform>().localPosition = new Vector3(0, Menu.AlturaPilar + 0.5f, 0);
+            Pilar.Secao.Extrude(
+                Menu.AlturaPilar,
+                ref Pilar.FiltroMalha,
+                Pilar.DIVISOES_MALHA);
+
+            var cargaCritica = CalcCargaCritica();
+
+            Menu.AlterarCargaCriticaInfo(cargaCritica);
+
+            Menu.sld_Carga.maxValue = (float)cargaCritica;
+            Refresh();
+        }
+
+        void OnCargaMudado(float value) { Menu.Carga = value;
+            Refresh();
+            txt_CargaValor.text = $"{Utils.FormatarForca(Menu.Carga)}";
+        }
+
+        void Refresh()
+        {
+            Pilar.Secao.Extrude(
+                Menu.AlturaPilar,
+                ref Pilar.FiltroMalha,
+                Pilar.DIVISOES_MALHA);
+
+            Flambar(
+                Pilar.Secao,
+                Menu.AlturaPilar,
+                Menu.Carga,
+                Vinculos.CoeficienteFlambagem,
+                Pilar.DIVISOES_MALHA + 1,
+                Menu.Exagero,
+                Menu.MaterialPropriedades);
+        }
+
+        double CalcCargaCritica()
+        {
+            var cargaCritica = CargaCriticaEuler(
+                Menu.MaterialPropriedades,
+                Pilar.Secao,
+                Menu.AlturaPilar,
+                Vinculos.CoeficienteFlambagem);
+            return cargaCritica;
+        }

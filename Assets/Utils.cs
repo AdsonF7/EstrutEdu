@@ -3,146 +3,133 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using Unity.VisualScripting;
+using UnityEditor.AssetImporters;
 using UnityEngine;
 
 namespace EstrutEdu
 {
-    public class Utils
+    public static class Utils
     {
-        public static Dictionary<string, MaterialPropriedades> ListaMateriais
+        public static List<ISecao> ListaSecoes = new List<ISecao>()
         {
-            get
-            {
-                return new Dictionary<string, MaterialPropriedades>()
-                {
-                    { "Aço Estrutural (Carbono)", new MaterialPropriedades(
-                        "Aço Estrutural",
-                        200e9f,
-                        250f,
-                        0.30f,
-                        "Aco") },
-                    { "Aço Inoxidável 304", new MaterialPropriedades(
-                        "Aço Inox 304",
-                        193e9f,
-                        290f,
-                        0.30f,
-                        "Aco") },
-                    { "Aço Inoxidável 440A", new MaterialPropriedades(
-                        "Aço Inox 440A",
-                        200e9f,
-                        290f,
-                        0.30f,
-                        "Aco") },
-                    { "Aço Ferramenta H13", new MaterialPropriedades(
-                        "Aço H13",
-                        215e9f,
-                        450f,
-                        0.30f,
-                        "Aco") },
-                    { "Concreto", new MaterialPropriedades(
-                        "Concreto",
-                        30e9f,
-                        30,
-                        0.2f,
-                        "Concreto") },
-                    { "Alumínio", new MaterialPropriedades(
-                        "Alumínio (Genérico)",
-                        69e9f,
-                        100,
-                        0.33f,
-                        "Aluminio") },
-                    { "Madeira", new MaterialPropriedades(
-                        "Madeira",
-                        12e9f,
-                        5,
-                        0.4f,
-                        "Madeira") },
-                    { "Ipê", new MaterialPropriedades(
-                        "Ipê",
-                        18e9f,
-                        100f,
-                        0.40f,
-                        "Madeira") },
-                    { "Jatobá", new MaterialPropriedades(
-                        "Jatobá",
-                        23.6e9f,
-                        120f,
-                        0.40f,
-                        "Madeira") },
-                    { "Freijó (seco)", new MaterialPropriedades(
-                        "Freijó",
-                        11.101e9f,
-                        95f,
-                        0.40f,
-                        "Madeira") },
-                    { "Pinus elliottii (seco)", new MaterialPropriedades(
-                        "Pinus elliottii",
-                        8.846e9f,
-                        70f,
-                        0.40f,
-                        "Madeira") }
-                };
-            }
-        }
-        public static Dictionary<string, SecaoVisualizadorParametros> ListaSecoes
+            new SecaoCircular(),
+            new SecaoRetangular()
+        };
+
+        public static void AtualizarShape(GameObject objeto, int indice, float valor)
         {
-            get
-            {
-                return new Dictionary<string, SecaoVisualizadorParametros>()
-                {
-                    { "Seção Circular", new SecaoVisualizadorParametros(
-                        typeof(SecaoCircular),
-                        new List<Tuple<string, string>> {
-                            new Tuple<string, string>("sld_ParamA", "" ),
-                            new Tuple<string, string>("txt_ParamA", "Raio da Seção")}) },
-                    { "Seção Retangular", new SecaoVisualizadorParametros(
-                        typeof(SecaoRetangular),
-                        new List<Tuple<string, string>> {
-                            new Tuple<string, string>("sld_ParamA", ""),
-                            new Tuple<string, string>("txt_ParamA", "Base da Seção"),
-                            new Tuple<string, string>("sld_ParamB", ""),
-                            new Tuple<string, string>("txt_ParamB", "Altura da Seção")}) },
-                    
-                    //{ "Viga T", typeof(SecaoVigaT) },
-                    //{ "Viga H", typeof(SecaoVigaH) }
-                };
-            }
+            if (objeto == null) return;
+
+            var skinned = objeto.GetComponent<SkinnedMeshRenderer>();
+            if (skinned == null) return;
+
+            int blendCount = skinned.sharedMesh.blendShapeCount;
+
+            if (blendCount > indice)
+                skinned.SetBlendShapeWeight(indice, valor);
         }
 
-        public static Dictionary<string, Apoio> ListaApoios
+        public static List<List<string>> ListaNomesParametros = new List<List<string>>()
         {
-            get
-            {
-                return new Dictionary<string, Apoio>
-                {
+            new List<string>() { "Diametro" },
+            new List<string>() { "Base", "Altura" }
+        };
 
-                };
+        public static List<MaterialPropriedades> ListaMateriais = new List<MaterialPropriedades>()
+        {
+            new MaterialPropriedades(
+                "Aço Estrutural",
+                200e9f,
+                250f,
+                0.30f,
+                "Aco"),
+            new MaterialPropriedades(
+                "Aço Inox 304",
+                193e9f,
+                290f,
+                0.30f,
+                "Aco"),
+            new MaterialPropriedades(
+                "Aço Inox 440A",
+                200e9f,
+                290f,
+                0.30f,
+                "Aco"),
+            new MaterialPropriedades(
+                "Aço H13",
+                215e9f,
+                450f,
+                0.30f,
+                "Aco"),
+            new MaterialPropriedades(
+                "Concreto",
+                30e9f,
+                30,
+                0.2f,
+                "Concreto"),
+            new MaterialPropriedades(
+                "Alumínio (Genérico)",
+                69e9f,
+                100,
+                0.33f,
+                "Aluminio"),
+            new MaterialPropriedades(
+                "Ipê",
+                18e9f,
+                100f,
+                0.40f,
+                "Madeira"),
+            new MaterialPropriedades(
+                "Jatobá",
+                23.6e9f,
+                120f,
+                0.40f,
+                "Madeira"),
+            new MaterialPropriedades(
+                "Freijó (seco)",
+                11.101e9f,
+                95f,
+                0.40f,
+                "Madeira"),
+            new MaterialPropriedades(
+                "Pinus elliottii (seco)",
+                8.846e9f,
+                70f,
+                0.40f,
+                "Madeira")
+        };
+
+        public static List<IVinculo> ListaVinculos = new List<IVinculo>()
+        {
+            new VinculoEngastado(),
+            new VinculoArticulado(),
+            new VinculoLivre()
+        };
+
+        public static string FormatarForca(double forca)
+        {
+            if (Math.Abs(forca) < 1000)
+            {
+                return $"{forca:F2} N";
             }
+
+            string[] unidades = { "N", "kN", "MN", "GN" };
+            int indiceUnidade = 0;
+            double valorMostrado = forca;
+
+            while (Math.Abs(valorMostrado) >= 1000 && indiceUnidade < unidades.Length - 1)
+            {
+                valorMostrado /= 1000;
+                indiceUnidade++;
+            }
+
+            return $"{valorMostrado:F2} {unidades[indiceUnidade]}";
         }
 
-        public static void SeletorMenuLateral(List<GameObject> objetos, List<Tuple<string, string>> filtro)
+        public static double Distancia(Vector2 p1, Vector2 p2)
         {
-            objetos.ForEach(x => x.SetActive(false));
-
-            foreach (var parametros in filtro)
-            {
-                objetos.Find(x => x.name == parametros.Item1)?
-                    .SetActive(true);
-            }
+            return Math.Sqrt(Math.Pow(p2.x - p1.x, 2) + Math.Pow(p2.y - p1.y, 2));
         }
     }
-
-    public struct SecaoVisualizadorParametros
-    {
-        public Type Forma { get; set; }
-        public List<Tuple<string, string>> Menu { get; set; }
-
-        public SecaoVisualizadorParametros(Type forma, List<Tuple<string, string>> menu)
-        {
-            Forma = forma;
-            Menu = menu;
-        }
-    }
-
-    
 }
