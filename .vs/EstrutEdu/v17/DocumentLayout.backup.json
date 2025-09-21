@@ -3,11 +3,11 @@
   "WorkspaceRootPath": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\assets\\pilar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|solutionrelative:assets\\pilar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|c:\\users\\adson\\documents\\github\\estrutedu\\assets\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|solutionrelative:assets\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|c:\\users\\adson\\documents\\github\\estrutedu\\assets\\vinculos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\assets\\vinculos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|solutionrelative:assets\\vinculos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -15,60 +15,80 @@
       "RelativeMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|solutionrelative:Assets\\Utils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\FlambagemMenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|solutionrelative:Assets\\FlambagemMenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\assets\\pilar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|solutionrelative:assets\\pilar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\assets\\vinculoeventos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|solutionrelative:assets\\vinculoeventos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\SecaoCircular.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|solutionrelative:Assets\\SecaoCircular.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\SecaoRetangular.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|solutionrelative:Assets\\SecaoRetangular.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\RotulaModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|solutionrelative:Assets\\RotulaModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\ISecao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|solutionrelative:Assets\\ISecao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\assets\\cameracontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|solutionrelative:assets\\cameracontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\Formulas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|solutionrelative:Assets\\Formulas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\SecaoRetangular.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|solutionrelative:Assets\\SecaoRetangular.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\assets\\secaocircular.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|solutionrelative:assets\\secaocircular.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\App.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|solutionrelative:Assets\\App.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\assets\\vinculoarticulado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|solutionrelative:assets\\vinculoarticulado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\MaterialPropriedades.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|solutionrelative:Assets\\MaterialPropriedades.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\assets\\vinculoengastado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|solutionrelative:assets\\vinculoengastado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\assets\\cameracontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|solutionrelative:assets\\cameracontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\trash.txt||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|solutionrelative:Assets\\trash.txt||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\assets\\apoioparametrosdrawer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|solutionrelative:assets\\apoioparametrosdrawer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\assets\\travarcamera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|solutionrelative:assets\\travarcamera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\RoleteModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|solutionrelative:Assets\\RoleteModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\VinculoLivre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|solutionrelative:Assets\\VinculoLivre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\assets\\colunacircular.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|solutionrelative:assets\\colunacircular.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\assets\\vinculoengastado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|solutionrelative:assets\\vinculoengastado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\IVinculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|solutionrelative:Assets\\IVinculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\RotulaModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|solutionrelative:Assets\\RotulaModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\Face.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|solutionrelative:Assets\\Face.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\assets\\vinculoarticulado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|solutionrelative:assets\\vinculoarticulado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\trash.txt||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|solutionrelative:Assets\\trash.txt||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\assets\\colunacircular.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|solutionrelative:assets\\colunacircular.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\Enums\\Enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -83,32 +103,12 @@
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Library\\PackageCache\\com.unity.ugui\\Runtime\\UGUI\\UI\\Core\\VertexModifiers\\PositionAsUV1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\Face.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|solutionrelative:Assets\\Face.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\TextMesh Pro\\Examples \u0026 Extras\\Scripts\\SkewTextExample.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|solutionrelative:Assets\\TextMesh Pro\\Examples \u0026 Extras\\Scripts\\SkewTextExample.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\MaterialPropriedades.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|solutionrelative:Assets\\MaterialPropriedades.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{80F91D17-AD57-DC4C-EFC2-4AC699857403}|Assembly-CSharp-Editor.csproj|C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\TutorialInfo\\Scripts\\Editor\\ReadmeEditor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{80F91D17-AD57-DC4C-EFC2-4AC699857403}|Assembly-CSharp-Editor.csproj|solutionrelative:Assets\\TutorialInfo\\Scripts\\Editor\\ReadmeEditor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\Formulas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|solutionrelative:Assets\\Formulas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\Menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|solutionrelative:Assets\\Menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\ApoioParametrosDrawer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|solutionrelative:Assets\\ApoioParametrosDrawer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\Structs\\ApoioParametros.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -117,10 +117,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\ColunaRetangularModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|solutionrelative:Assets\\ColunaRetangularModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\RoleteModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E8182866-6BA1-363D-D027-DB79404E2314}|Assembly-CSharp.csproj|solutionrelative:Assets\\RoleteModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -130,46 +126,19 @@
       "DocumentGroups": [
         {
           "DockedWidth": 125,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
               "Title": "Pilar.cs",
               "DocumentMoniker": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\Pilar.cs",
               "RelativeDocumentMoniker": "Assets\\Pilar.cs",
               "ToolTip": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\Pilar.cs",
               "RelativeToolTip": "Assets\\Pilar.cs",
-              "ViewState": "AgIAAHwAAAAAAAAAAAA0wIgAAAAxAAAAAAAAAA==",
+              "ViewState": "AgIAAOIAAAAAAAAAAAAkwPQAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-04T08:54:15.265Z",
-              "IsPinned": true,
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "VinculoEventos.cs",
-              "DocumentMoniker": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\VinculoEventos.cs",
-              "RelativeDocumentMoniker": "Assets\\VinculoEventos.cs",
-              "ToolTip": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\VinculoEventos.cs",
-              "RelativeToolTip": "Assets\\VinculoEventos.cs",
-              "ViewState": "AgIAACwAAAAAAAAAAAAQwDIAAAApAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-04T09:35:33.624Z",
-              "IsPinned": true
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "FlambagemMenu.cs",
-              "DocumentMoniker": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\FlambagemMenu.cs",
-              "RelativeDocumentMoniker": "Assets\\FlambagemMenu.cs",
-              "ToolTip": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\FlambagemMenu.cs",
-              "RelativeToolTip": "Assets\\FlambagemMenu.cs",
-              "ViewState": "AgIAAEEAAAAAAAAAAAAswFwAAAAjAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-04T09:25:45.167Z",
               "IsPinned": true
             },
             {
@@ -193,76 +162,51 @@
               "RelativeDocumentMoniker": "Assets\\Vinculos.cs",
               "ToolTip": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\Vinculos.cs",
               "RelativeToolTip": "Assets\\Vinculos.cs",
-              "ViewState": "AgIAANgAAAAAAAAAAAA1wN4AAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAADQAAAAAAAAAAAAgwD0AAABBAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-04T09:08:56.921Z",
-              "IsPinned": true,
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SecaoRetangular.cs",
+              "DocumentMoniker": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\SecaoRetangular.cs",
+              "RelativeDocumentMoniker": "Assets\\SecaoRetangular.cs",
+              "ToolTip": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\SecaoRetangular.cs",
+              "RelativeToolTip": "Assets\\SecaoRetangular.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAwwCwAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T05:31:57.912Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MaterialPropriedades.cs",
+              "DocumentMoniker": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\MaterialPropriedades.cs",
+              "RelativeDocumentMoniker": "Assets\\MaterialPropriedades.cs",
+              "ToolTip": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\MaterialPropriedades.cs",
+              "RelativeToolTip": "Assets\\MaterialPropriedades.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAzwAkAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T09:01:50.544Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Menu.cs",
+              "DocumentMoniker": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\Menu.cs",
+              "RelativeDocumentMoniker": "Assets\\Menu.cs",
+              "ToolTip": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\Menu.cs*",
+              "RelativeToolTip": "Assets\\Menu.cs*",
+              "ViewState": "AgIAAEMBAAAAAAAAAAAAwDkBAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T14:46:18.7Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "ColunaCircular.cs",
-              "DocumentMoniker": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\ColunaCircular.cs",
-              "RelativeDocumentMoniker": "Assets\\ColunaCircular.cs",
-              "ToolTip": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\ColunaCircular.cs",
-              "RelativeToolTip": "Assets\\ColunaCircular.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-13T15:43:21.853Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 23,
-              "Title": "ReadmeEditor.cs",
-              "DocumentMoniker": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\TutorialInfo\\Scripts\\Editor\\ReadmeEditor.cs",
-              "RelativeDocumentMoniker": "Assets\\TutorialInfo\\Scripts\\Editor\\ReadmeEditor.cs",
-              "ToolTip": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\TutorialInfo\\Scripts\\Editor\\ReadmeEditor.cs",
-              "RelativeToolTip": "Assets\\TutorialInfo\\Scripts\\Editor\\ReadmeEditor.cs",
-              "ViewState": "AgIAAFEAAAAAAAAAAAAAAFEAAABlAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-08T05:31:51.213Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "Enums.cs",
-              "DocumentMoniker": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\Enums\\Enums.cs",
-              "RelativeDocumentMoniker": "Assets\\Enums\\Enums.cs",
-              "ToolTip": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\Enums\\Enums.cs",
-              "RelativeToolTip": "Assets\\Enums\\Enums.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAswBEAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-07T07:18:14.414Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Utils.cs",
-              "DocumentMoniker": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\Utils.cs",
-              "RelativeDocumentMoniker": "Assets\\Utils.cs",
-              "ToolTip": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\Utils.cs",
-              "RelativeToolTip": "Assets\\Utils.cs",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAywBkAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-04T11:09:36.565Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "VinculoLivre.cs",
-              "DocumentMoniker": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\VinculoLivre.cs",
-              "RelativeDocumentMoniker": "Assets\\VinculoLivre.cs",
-              "ToolTip": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\VinculoLivre.cs",
-              "RelativeToolTip": "Assets\\VinculoLivre.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAswAwAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-04T10:12:58.792Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 16,
               "Title": "VinculoEngastado.cs",
               "DocumentMoniker": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\VinculoEngastado.cs",
               "RelativeDocumentMoniker": "Assets\\VinculoEngastado.cs",
@@ -274,7 +218,115 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 15,
+              "Title": "VinculoLivre.cs",
+              "DocumentMoniker": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\VinculoLivre.cs",
+              "RelativeDocumentMoniker": "Assets\\VinculoLivre.cs",
+              "ToolTip": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\VinculoLivre.cs",
+              "RelativeToolTip": "Assets\\VinculoLivre.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T10:12:58.792Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Utils.cs",
+              "DocumentMoniker": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\Utils.cs",
+              "RelativeDocumentMoniker": "Assets\\Utils.cs",
+              "ToolTip": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\Utils.cs",
+              "RelativeToolTip": "Assets\\Utils.cs",
+              "ViewState": "AgIAAG4AAAAAAAAAAAAIwH4AAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T11:09:36.565Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Enums.cs",
+              "DocumentMoniker": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\Enums\\Enums.cs",
+              "RelativeDocumentMoniker": "Assets\\Enums\\Enums.cs",
+              "ToolTip": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\Enums\\Enums.cs",
+              "RelativeToolTip": "Assets\\Enums\\Enums.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAswBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T07:18:14.414Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Formulas.cs",
+              "DocumentMoniker": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\Formulas.cs",
+              "RelativeDocumentMoniker": "Assets\\Formulas.cs",
+              "ToolTip": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\Formulas.cs",
+              "RelativeToolTip": "Assets\\Formulas.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAG0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T06:15:23.9Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SecaoCircular.cs",
+              "DocumentMoniker": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\SecaoCircular.cs",
+              "RelativeDocumentMoniker": "Assets\\SecaoCircular.cs",
+              "ToolTip": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\SecaoCircular.cs",
+              "RelativeToolTip": "Assets\\SecaoCircular.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAkwC8AAABgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T05:31:54.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CameraControl.cs",
+              "DocumentMoniker": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\CameraControl.cs",
+              "RelativeDocumentMoniker": "Assets\\CameraControl.cs",
+              "ToolTip": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\CameraControl.cs",
+              "RelativeToolTip": "Assets\\CameraControl.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAADwvygAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T15:43:24.704Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ISecao.cs",
+              "DocumentMoniker": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\ISecao.cs",
+              "RelativeDocumentMoniker": "Assets\\ISecao.cs",
+              "ToolTip": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\ISecao.cs",
+              "RelativeToolTip": "Assets\\ISecao.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAA6wCAAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T08:30:40.888Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RotulaModel.cs",
+              "DocumentMoniker": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\RotulaModel.cs",
+              "RelativeDocumentMoniker": "Assets\\RotulaModel.cs",
+              "ToolTip": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\RotulaModel.cs",
+              "RelativeToolTip": "Assets\\RotulaModel.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAgwD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T09:04:32.488Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IVinculo.cs",
+              "DocumentMoniker": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\IVinculo.cs",
+              "RelativeDocumentMoniker": "Assets\\IVinculo.cs",
+              "ToolTip": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\IVinculo.cs",
+              "RelativeToolTip": "Assets\\IVinculo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T10:10:48.452Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
               "Title": "VinculoArticulado.cs",
               "DocumentMoniker": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\VinculoArticulado.cs",
               "RelativeDocumentMoniker": "Assets\\VinculoArticulado.cs",
@@ -286,91 +338,43 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "IVinculo.cs",
-              "DocumentMoniker": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\IVinculo.cs",
-              "RelativeDocumentMoniker": "Assets\\IVinculo.cs",
-              "ToolTip": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\IVinculo.cs",
-              "RelativeToolTip": "Assets\\IVinculo.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAdAAAAAAAAAA==",
+              "DocumentIndex": 26,
+              "Title": "ReadmeEditor.cs",
+              "DocumentMoniker": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\TutorialInfo\\Scripts\\Editor\\ReadmeEditor.cs",
+              "RelativeDocumentMoniker": "Assets\\TutorialInfo\\Scripts\\Editor\\ReadmeEditor.cs",
+              "ToolTip": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\TutorialInfo\\Scripts\\Editor\\ReadmeEditor.cs",
+              "RelativeToolTip": "Assets\\TutorialInfo\\Scripts\\Editor\\ReadmeEditor.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAAAFEAAABlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-04T10:10:48.452Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "RotulaModel.cs",
-              "DocumentMoniker": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\RotulaModel.cs",
-              "RelativeDocumentMoniker": "Assets\\RotulaModel.cs",
-              "ToolTip": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\RotulaModel.cs",
-              "RelativeToolTip": "Assets\\RotulaModel.cs",
-              "ViewState": "AgIAACoAAAAAAAAAAAAAACoAAAATAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-04T09:04:32.488Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "ISecao.cs",
-              "DocumentMoniker": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\ISecao.cs",
-              "RelativeDocumentMoniker": "Assets\\ISecao.cs",
-              "ToolTip": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\ISecao.cs",
-              "RelativeToolTip": "Assets\\ISecao.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAywBAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-05T08:30:40.888Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "SecaoCircular.cs",
-              "DocumentMoniker": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\SecaoCircular.cs",
-              "RelativeDocumentMoniker": "Assets\\SecaoCircular.cs",
-              "ToolTip": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\SecaoCircular.cs",
-              "RelativeToolTip": "Assets\\SecaoCircular.cs",
-              "ViewState": "AgIAABAAAAAAAAAAAAAwwBYAAAA+AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-08T05:31:54.049Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "CameraControl.cs",
-              "DocumentMoniker": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\CameraControl.cs",
-              "RelativeDocumentMoniker": "Assets\\CameraControl.cs",
-              "ToolTip": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\CameraControl.cs",
-              "RelativeToolTip": "Assets\\CameraControl.cs",
-              "ViewState": "AgIAABkAAAAAAAAAAAAywCgAAAAgAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-13T15:43:24.704Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "SecaoRetangular.cs",
-              "DocumentMoniker": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\SecaoRetangular.cs",
-              "RelativeDocumentMoniker": "Assets\\SecaoRetangular.cs",
-              "ToolTip": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\SecaoRetangular.cs",
-              "RelativeToolTip": "Assets\\SecaoRetangular.cs",
-              "ViewState": "AgIAAB4AAAAAAAAAAAA1wCkAAAAQAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-08T05:31:57.912Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 22,
-              "Title": "MaterialPropriedades.cs",
-              "DocumentMoniker": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\MaterialPropriedades.cs",
-              "RelativeDocumentMoniker": "Assets\\MaterialPropriedades.cs",
-              "ToolTip": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\MaterialPropriedades.cs",
-              "RelativeToolTip": "Assets\\MaterialPropriedades.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAlAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-04T09:01:50.544Z"
+              "WhenOpened": "2025-09-08T05:31:51.213Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 21,
+              "Title": "ColunaCircular.cs",
+              "DocumentMoniker": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\ColunaCircular.cs",
+              "RelativeDocumentMoniker": "Assets\\ColunaCircular.cs",
+              "ToolTip": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\ColunaCircular.cs",
+              "RelativeToolTip": "Assets\\ColunaCircular.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T15:43:21.853Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "TravarCamera.cs",
+              "DocumentMoniker": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\TravarCamera.cs",
+              "RelativeDocumentMoniker": "Assets\\TravarCamera.cs",
+              "ToolTip": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\TravarCamera.cs",
+              "RelativeToolTip": "Assets\\TravarCamera.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T05:38:22.535Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
               "Title": "SkewTextExample.cs",
               "DocumentMoniker": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\TextMesh Pro\\Examples \u0026 Extras\\Scripts\\SkewTextExample.cs",
               "RelativeDocumentMoniker": "Assets\\TextMesh Pro\\Examples \u0026 Extras\\Scripts\\SkewTextExample.cs",
@@ -382,31 +386,31 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 20,
               "Title": "trash.txt",
               "DocumentMoniker": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\trash.txt",
               "RelativeDocumentMoniker": "Assets\\trash.txt",
               "ToolTip": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\trash.txt",
               "RelativeToolTip": "Assets\\trash.txt",
-              "ViewState": "AgIAAKwAAAAAAAAAAAAjwMcAAAAWAAAAAAAAAA==",
+              "ViewState": "AgIAAKgAAAAAAAAAAAAAAKgAAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
               "WhenOpened": "2025-09-07T15:22:11.97Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 18,
               "Title": "Face.cs",
               "DocumentMoniker": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\Face.cs",
               "RelativeDocumentMoniker": "Assets\\Face.cs",
               "ToolTip": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\Face.cs",
               "RelativeToolTip": "Assets\\Face.cs",
-              "ViewState": "AgIAABEAAAAAAAAAAIBAwBwAAAAYAAAAAAAAAA==",
+              "ViewState": "AgIAABIAAAAAAAAAAAAmwBwAAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-08T05:31:48.337Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 24,
               "Title": "PositionAsUV1.cs",
               "DocumentMoniker": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Library\\PackageCache\\com.unity.ugui\\Runtime\\UGUI\\UI\\Core\\VertexModifiers\\PositionAsUV1.cs",
               "RelativeDocumentMoniker": "Library\\PackageCache\\com.unity.ugui\\Runtime\\UGUI\\UI\\Core\\VertexModifiers\\PositionAsUV1.cs",
@@ -418,7 +422,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 23,
               "Title": "Lit.shader",
               "DocumentMoniker": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Library\\PackageCache\\com.unity.render-pipelines.universal\\Shaders\\Lit.shader",
               "RelativeDocumentMoniker": "Library\\PackageCache\\com.unity.render-pipelines.universal\\Shaders\\Lit.shader",
@@ -430,31 +434,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
-              "Title": "Formulas.cs",
-              "DocumentMoniker": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\Formulas.cs",
-              "RelativeDocumentMoniker": "Assets\\Formulas.cs",
-              "ToolTip": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\Formulas.cs",
-              "RelativeToolTip": "Assets\\Formulas.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-08T06:15:23.9Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 25,
-              "Title": "Menu.cs",
-              "DocumentMoniker": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\Menu.cs",
-              "RelativeDocumentMoniker": "Assets\\Menu.cs",
-              "ToolTip": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\Menu.cs",
-              "RelativeToolTip": "Assets\\Menu.cs",
-              "ViewState": "AgIAANkAAAAAAAAAAAD4v+QAAAAYAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-07T14:46:18.7Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 12,
               "Title": "ApoioParametrosDrawer.cs",
               "DocumentMoniker": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\ApoioParametrosDrawer.cs",
               "RelativeDocumentMoniker": "Assets\\ApoioParametrosDrawer.cs",
@@ -490,13 +470,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
+              "DocumentIndex": 14,
               "Title": "RoleteModel.cs",
               "DocumentMoniker": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\RoleteModel.cs",
               "RelativeDocumentMoniker": "Assets\\RoleteModel.cs",
               "ToolTip": "C:\\Users\\adson\\Documents\\GitHub\\EstrutEdu\\Assets\\RoleteModel.cs",
               "RelativeToolTip": "Assets\\RoleteModel.cs",
-              "ViewState": "AgIAACIAAAAAAAAAAAAIwAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-04T09:04:26.244Z"
             }

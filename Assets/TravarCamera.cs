@@ -1,8 +1,8 @@
 using UnityEngine;
 
-public class LookAtCamera : MonoBehaviour
+public class TravarCamera : MonoBehaviour
 {
-    public Camera cam; // arrasta a MainCamera aqui (ou pega no Start)
+    public Camera cam;
 
     void Start()
     {
@@ -13,7 +13,7 @@ public class LookAtCamera : MonoBehaviour
     void LateUpdate()
     {
         Vector3 dir = transform.position - cam.transform.position;
-        dir.y = 0; // trava no eixo Y
+        dir.y = 0;
         transform.rotation = Quaternion.LookRotation(dir);
     }
 }

@@ -432,7 +432,6 @@
 "Assets/Compressao.cs"
 "Assets/Enums/Enums.cs"
 "Assets/Face.cs"
-"Assets/FlambagemMenu.cs"
 "Assets/FlambagemSeletorMenu.cs"
 "Assets/Formulas.cs"
 "Assets/Geometry.cs"
@@ -441,6 +440,7 @@
 "Assets/Line.cs"
 "Assets/MaterialPropriedades.cs"
 "Assets/Menu.cs"
+"Assets/MenuApp.cs"
 "Assets/Pilar.cs"
 "Assets/Point2D.cs"
 "Assets/Point3D.cs"
@@ -493,7 +493,6 @@
 "Assets/Utils.cs"
 "Assets/VinculoArticulado.cs"
 "Assets/VinculoEngastado.cs"
-"Assets/VinculoEventos.cs"
 "Assets/VinculoLivre.cs"
 "Assets/Vinculos.cs"
 -langversion:9.0

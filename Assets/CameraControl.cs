@@ -15,8 +15,7 @@ class CameraControl : MonoBehaviour
     {
         if (alvo != null)
         {
-            Vector3 pos = transform.position - alvo.position;
-            //distancia = pos.magnitude;
+            Vector3 pos = transform.position - alvo.position + new Vector3(0, 1,0);
         }
 
         Vector3 angulos = transform.eulerAngles;

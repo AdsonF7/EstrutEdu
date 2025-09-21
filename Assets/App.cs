@@ -11,7 +11,7 @@ namespace EstrutEdu
     public class App : MonoBehaviour
     {
         public double Amplitude = 0.05f;
-        public FlambagemMenu Menu;
+        public Menu Menu;
         public Pilar Pilar { get; set; }
         public GameObject ForcaVetorGO { get; set; }
         public TextMeshPro txt_CargaValor { get; set; }
