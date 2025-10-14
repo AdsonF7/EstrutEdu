@@ -61,7 +61,20 @@
     <Analyzer Include="C:\Program Files\Unity\Hub\Editor\6000.0.30f1\Editor\Data\Tools\Unity.SourceGenerators\Unity.UIToolkit.SourceGenerator.dll" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Assets\Trash 1\Editor\Face.cs" />
     <Compile Include="Assets\TutorialInfo\Scripts\Editor\ReadmeEditor.cs" />
+    <Compile Include="Assets\Trash 1\Editor\RoleteModel.cs" />
+    <Compile Include="Assets\Trash 1\Editor\Steel.cs" />
+    <Compile Include="Assets\Trash 1\Editor\Point2D.cs" />
+    <Compile Include="Assets\Trash 1\Editor\ApoioParametrosDrawer.cs" />
+    <Compile Include="Assets\Trash 1\Editor\Rotate.cs" />
+    <Compile Include="Assets\Trash 1\Editor\RotulaModel.cs" />
+    <Compile Include="Assets\Trash 1\Editor\Line.cs" />
+    <Compile Include="Assets\Trash 1\Editor\Geometry.cs" />
+    <Compile Include="Assets\Trash 1\Editor\Point3D.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Assets\Trash 1\Editor\trash.txt" />
   </ItemGroup>
   <ItemGroup>
     <Reference Include="UnityEngine">
