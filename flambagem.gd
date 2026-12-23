@@ -12,6 +12,7 @@ const MATERIAIS := [
 ]
 const Fisica = preload("res://engenharia/flambagem.gd")
 const Ensaios = preload("res://experimentos/ensaios.gd")
+const Propriedade = preload("res://interface/propriedade.gd")
 var grafico := preload("res://interface/grafico.gd").new()
 var resumo := Label.new()
 var legenda := Label.new()
@@ -90,7 +91,7 @@ func _ready() -> void:
 	colunas.add_child(rolagem)
 	campos = VBoxContainer.new()
 	campos.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-	campos.add_theme_constant_override("separation", 8)
+	campos.add_theme_constant_override("separation", 5)
 	rolagem.add_child(campos)
 
 	var titulo := Label.new()
@@ -113,11 +114,12 @@ func _ready() -> void:
 	escala = opcoes("Escala", ["1:1", "1:10", "1:100"])
 	comprimento = numero("Comprimento (m)", 0.01, 10.0, 0.01, 0.30)
 	a = numero("Diâmetro (mm)", 1.0, 1000.0, 1.0, 100.0)
-	medida = a.get_parent().get_child(0)
+	medida = a.get_node("../Ajuste/Rotulo")
 	b = numero("Altura da seção (mm)", 1.0, 1000.0, 1.0, 100.0)
 	segunda_medida = b.get_parent()
 	modulo = numero("Módulo elástico (GPa)", 167.0, 177.0, 0.01, 172.0)
 	carga = numero("Carga (N)", 0.0, 1.0e8, 0.001, 1.0)
+	carga.get_node("../Ajuste/Barra").drag_started.connect(pausar)
 	ajuste_carga = HSlider.new()
 	ajuste_carga.step = 0.001
 	ajuste_carga.min_value = carga.min_value
@@ -216,6 +218,7 @@ func numero(rotulo: String, minimo: float, maximo: float, passo: float,
 	campo.value = inicial
 	campo.custom_minimum_size.x = 142
 	linha(rotulo).add_child(campo)
+	Propriedade.adicionar(campo)
 	campo.value_changed.connect(atualizar)
 	return campo
 

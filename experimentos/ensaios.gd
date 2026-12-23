@@ -2,6 +2,7 @@ extends AcceptDialog
 
 const Fisica = preload("res://engenharia/flambagem.gd")
 const Axial = preload("res://experimentos/axial.tscn")
+const Propriedade = preload("res://interface/propriedade.gd")
 var cena := Axial.instantiate()
 var visualizacao := VBoxContainer.new()
 var controles := VBoxContainer.new()
@@ -27,7 +28,7 @@ func abrir(e: float, l: float, a: float, b: float, forma: int,
 	colunas.add_theme_constant_override("separation", 24)
 	add_child(colunas)
 	painel.custom_minimum_size.x = 400
-	painel.add_theme_constant_override("separation", 10)
+	painel.add_theme_constant_override("separation", 6)
 	colunas.add_child(painel)
 	colunas.add_child(visualizacao)
 	visualizacao.size_flags_horizontal = Control.SIZE_EXPAND_FILL
@@ -48,14 +49,14 @@ func abrir(e: float, l: float, a: float, b: float, forma: int,
 	secao.add_item("Retangular")
 	secao.select(forma)
 	painel.add_child(secao)
-	campo("Comprimento (m)", l)
-	campo("Diâmetro / base (mm)", a)
-	campo("Altura (mm)", b)
-	campo("E (GPa)", e)
-	campo("G (GPa)", 77)
+	campo("Comprimento (m)", l, 10)
+	campo("Diâmetro / base (mm)", a, 1000)
+	campo("Altura (mm)", b, 1000)
+	campo("E (GPa)", e, 300)
+	campo("G (GPa)", 77, 150)
 	campo("Força (N)", forca)
-	campo("Torque (N·m)", 100)
-	campo("Força na ponta (N)", 1000)
+	campo("Torque (N·m)", 100, 1000)
+	campo("Força na ponta (N)", 1000, 10000)
 	painel.add_child(controles)
 	ajuste.min_value = 0
 	ajuste.max_value = clampf(forca * 2, 1000, campos[5].max_value)
@@ -91,7 +92,7 @@ func abrir(e: float, l: float, a: float, b: float, forma: int,
 	popup_centered(Vector2i(1020,670))
 
 
-func campo(nome: String, valor: float) -> void:
+func campo(nome: String, valor: float, teto: float = 0.0) -> void:
 	var linha := HBoxContainer.new()
 	painel.add_child(linha)
 	var texto := Label.new()
@@ -106,6 +107,8 @@ func campo(nome: String, valor: float) -> void:
 	entrada.custom_minimum_size.x = 185
 	entrada.value_changed.connect(calcular)
 	linha.add_child(entrada)
+	if teto > 0:
+		Propriedade.adicionar(entrada, teto)
 	campos.append(entrada)
 
 
